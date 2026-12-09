@@ -1,6 +1,6 @@
 # creart
 
-CLI Node.js tanpa dependensi untuk **CreArt AI** (`creartai.com`): generate gambar, edit foto, upscale, generate video, dan animasi dari gambar. Dibangun dari hasil reverse engineering aplikasi Android CreArt v3.1.0 dan bundle web resminya.
+**CreArt AI** (`creartai.com`): generate gambar, edit foto, upscale, generate video, dan animasi dari gambar. Dibangun dari hasil reverse engineering aplikasi Android CreArt v3.1.0 dan bundle web resminya.
 
 ```
 node creart.js image "kucing oranye di meja kayu, cahaya jendela" --ratio 16x9
