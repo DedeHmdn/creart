@@ -1,0 +1,30 @@
+{
+  "name": "creart",
+  "version": "1.0.0",
+  "description": "CLI Node.js tanpa dependensi untuk CreArt AI: generate gambar, edit, upscale, video, dan animasi.",
+  "license": "MIT",
+  "author": "DedeHmdn",
+  "bin": {
+    "creart": "creart.js"
+  },
+  "main": "creart.js",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node creart.js",
+    "check": "node --check creart.js && node --check lib/api.js && node --check lib/appcheck.js && node --check lib/firebase.js && node --check lib/session.js && node --check lib/jwt.js && node --check lib/constants.js"
+  },
+  "files": [
+    "creart.js",
+    "lib"
+  ],
+  "keywords": [
+    "creart",
+    "ai",
+    "image-generation",
+    "video-generation",
+    "cli",
+    "reverse-engineering"
+  ]
+}
